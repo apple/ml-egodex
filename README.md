@@ -119,7 +119,7 @@ Here is a non-exhaustive list of third-party projects using EgoDex that you may 
 
 ## License 
 
-The code in this repository is released under the terms detailed in LICENSE.txt. The dataset is available under CC-by-NC-ND terms. 
+The code in this repository is released under the terms detailed in LICENSE. The dataset is available under CC-by-NC-ND terms. 
 
 ## Citation
 
