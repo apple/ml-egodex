@@ -12,6 +12,7 @@ LEFT_MIDDLE = ['leftMiddleFingerMetacarpal', 'leftMiddleFingerKnuckle', 'leftMid
 LEFT_INDEX = ['leftIndexFingerMetacarpal', 'leftIndexFingerKnuckle', 'leftIndexFingerIntermediateBase', 'leftIndexFingerIntermediateTip', 'leftIndexFingerTip']
 LEFT_THUMB = ['leftThumbKnuckle', 'leftThumbIntermediateBase', 'leftThumbIntermediateTip', 'leftThumbTip',]
 LEFT_FINGERS = LEFT_LITTLE + LEFT_RING + LEFT_MIDDLE + LEFT_INDEX + LEFT_THUMB
+NEW_LEFT_FINGERS = LEFT_THUMB + LEFT_INDEX + LEFT_MIDDLE + LEFT_RING + LEFT_LITTLE 
 
 # right fingers
 RIGHT_LITTLE = ['rightLittleFingerMetacarpal', 'rightLittleFingerKnuckle', 'rightLittleFingerIntermediateBase',  'rightLittleFingerIntermediateTip', 'rightLittleFingerTip']
@@ -20,6 +21,7 @@ RIGHT_MIDDLE = ['rightMiddleFingerMetacarpal', 'rightMiddleFingerKnuckle', 'righ
 RIGHT_INDEX = ['rightIndexFingerMetacarpal', 'rightIndexFingerKnuckle', 'rightIndexFingerIntermediateBase', 'rightIndexFingerIntermediateTip', 'rightIndexFingerTip']
 RIGHT_THUMB = ['rightThumbKnuckle', 'rightThumbIntermediateBase', 'rightThumbIntermediateTip', 'rightThumbTip',]
 RIGHT_FINGERS = RIGHT_LITTLE + RIGHT_RING + RIGHT_MIDDLE + RIGHT_INDEX + RIGHT_THUMB
+NEW_RIGHT_FINGERS = RIGHT_THUMB + RIGHT_INDEX + RIGHT_MIDDLE + RIGHT_RING + RIGHT_LITTLE
 
 # left arm
 LEFT_ARM = ['leftShoulder', 'leftArm', 'leftForearm', 'leftHand']

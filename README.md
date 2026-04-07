@@ -136,3 +136,14 @@ If you find this code or data useful, please cite the EgoDex paper:
       url={https://arxiv.org/abs/2505.11709}, 
 }
 ```
+
+
+# Retarget Robot Motion from EgoDex
+
+* rerun 可视化
+
+```bash
+pip3 install rerun-sdk==0.22.0
+
+python3 visualization_egodex.py --data_dir /path/to/your/dataset
+```

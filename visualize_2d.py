@@ -18,7 +18,7 @@ def main(args):
     # use simple pytorch dataset to load the data
     dataset = SimpleDataset(args.data_dir, query_tfs=QUERY_TFS)
     tf2idx = {k: i for i, k in enumerate(QUERY_TFS)}
-    num_transitions = dataset.cumulative_len[args.num_episodes - 1]
+    num_transitions = dataset.cumulative_len[int(args.num_episodes) - 1]
 
     def get_finger_pts(finger_tf_names, tfs_in_cam, right=True):
         hand_name = 'rightHand'
